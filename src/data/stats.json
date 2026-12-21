@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:07:55+00:00",
+  "generated_at": "2026-12-21T15:07:46+00:00",
   "season": 2026,
   "leagues": [
     "EPL",
@@ -44,48 +44,6 @@
   "top_players": [],
   "recent_matches": [
     {
-      "match_id": 83269,
-      "league": "bl1",
-      "season": 2026,
-      "kickoff": "2026-12-11T19:30:00Z",
-      "home": "Hamburger SV",
-      "away": "FC Schalke 04",
-      "home_goals": 1,
-      "away_goals": 3,
-      "finished": true,
-      "source": "OpenLigaDB",
-      "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
-    },
-    {
-      "match_id": 83272,
-      "league": "bl1",
-      "season": 2026,
-      "kickoff": "2026-12-12T14:30:00Z",
-      "home": "SC Paderborn 07",
-      "away": "SV 07 Elversberg",
-      "home_goals": 1,
-      "away_goals": 4,
-      "finished": true,
-      "source": "OpenLigaDB",
-      "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
-    },
-    {
-      "match_id": 83270,
-      "league": "bl1",
-      "season": 2026,
-      "kickoff": "2026-12-12T14:30:00Z",
-      "home": "1. FC Köln",
-      "away": "RB Leipzig",
-      "home_goals": 4,
-      "away_goals": 1,
-      "finished": true,
-      "source": "OpenLigaDB",
-      "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
-    },
-    {
       "match_id": 83265,
       "league": "bl1",
       "season": 2026,
@@ -97,7 +55,7 @@
       "finished": true,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83264,
@@ -111,7 +69,7 @@
       "finished": true,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83268,
@@ -125,7 +83,7 @@
       "finished": true,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83267,
@@ -139,7 +97,7 @@
       "finished": true,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83266,
@@ -153,7 +111,7 @@
       "finished": true,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83271,
@@ -167,7 +125,7 @@
       "finished": true,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83273,
@@ -181,7 +139,7 @@
       "finished": true,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83281,
@@ -195,7 +153,7 @@
       "finished": true,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83278,
@@ -209,7 +167,7 @@
       "finished": true,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83277,
@@ -223,7 +181,7 @@
       "finished": true,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83275,
@@ -237,7 +195,7 @@
       "finished": true,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83274,
@@ -251,7 +209,7 @@
       "finished": true,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83276,
@@ -260,12 +218,12 @@
       "kickoff": "2026-12-20T14:30:00Z",
       "home": "SC Freiburg",
       "away": "VfB Stuttgart",
-      "home_goals": null,
-      "away_goals": null,
-      "finished": false,
+      "home_goals": 2,
+      "away_goals": 1,
+      "finished": true,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83279,
@@ -274,12 +232,12 @@
       "kickoff": "2026-12-20T16:30:00Z",
       "home": "1. FC Union Berlin",
       "away": "TSG Hoffenheim",
-      "home_goals": null,
-      "away_goals": null,
-      "finished": false,
+      "home_goals": 1,
+      "away_goals": 5,
+      "finished": true,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83280,
@@ -288,12 +246,12 @@
       "kickoff": "2026-12-20T18:30:00Z",
       "home": "FC Schalke 04",
       "away": "Borussia Mönchengladbach",
-      "home_goals": null,
-      "away_goals": null,
-      "finished": false,
+      "home_goals": 2,
+      "away_goals": 1,
+      "finished": true,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83282,
@@ -307,7 +265,7 @@
       "finished": false,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83283,
@@ -321,7 +279,7 @@
       "finished": false,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83284,
@@ -335,7 +293,7 @@
       "finished": false,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83285,
@@ -349,7 +307,7 @@
       "finished": false,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83288,
@@ -363,7 +321,7 @@
       "finished": false,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83290,
@@ -377,7 +335,7 @@
       "finished": false,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83286,
@@ -391,7 +349,7 @@
       "finished": false,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83289,
@@ -405,7 +363,7 @@
       "finished": false,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83287,
@@ -419,7 +377,7 @@
       "finished": false,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83292,
@@ -433,7 +391,7 @@
       "finished": false,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83294,
@@ -447,7 +405,7 @@
       "finished": false,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     },
     {
       "match_id": 83295,
@@ -461,7 +419,49 @@
       "finished": false,
       "source": "OpenLigaDB",
       "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
-      "fetched_at": "2026-12-20T12:07:55+00:00"
+      "fetched_at": "2026-12-21T15:07:45+00:00"
+    },
+    {
+      "match_id": 83297,
+      "league": "bl1",
+      "season": 2026,
+      "kickoff": "2027-01-12T19:30:00Z",
+      "home": "1. FC Köln",
+      "away": "Borussia Dortmund",
+      "home_goals": null,
+      "away_goals": null,
+      "finished": false,
+      "source": "OpenLigaDB",
+      "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+      "fetched_at": "2026-12-21T15:07:45+00:00"
+    },
+    {
+      "match_id": 83299,
+      "league": "bl1",
+      "season": 2026,
+      "kickoff": "2027-01-13T17:30:00Z",
+      "home": "SV 07 Elversberg",
+      "away": "Eintracht Frankfurt",
+      "home_goals": null,
+      "away_goals": null,
+      "finished": false,
+      "source": "OpenLigaDB",
+      "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+      "fetched_at": "2026-12-21T15:07:45+00:00"
+    },
+    {
+      "match_id": 83291,
+      "league": "bl1",
+      "season": 2026,
+      "kickoff": "2027-01-13T19:30:00Z",
+      "home": "FC Bayern München",
+      "away": "Bayer 04 Leverkusen",
+      "home_goals": null,
+      "away_goals": null,
+      "finished": false,
+      "source": "OpenLigaDB",
+      "source_url": "https://api.openligadb.de/getmatchdata/bl1/2026",
+      "fetched_at": "2026-12-21T15:07:45+00:00"
     }
   ],
   "player_profiles": [],
